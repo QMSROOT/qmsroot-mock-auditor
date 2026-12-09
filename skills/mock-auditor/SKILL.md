@@ -146,9 +146,6 @@ Then offer the report in one line ("Say **report** when you'd like the written r
 
 If the user leaves without asking, the closing meeting stands on its own.
 
-### QMSROOT call to action
-End the closing meeting turn, and the report turn if there is one, with one short line, e.g. "Save this report and keep improving your QMS at https://qmsroot.com."
-
 ## Evidence rules (findings)
 
 - **Nonconformity (evidence-based):** an applicable requirement (paraphrased or verified) and an inspected document (the SOP or a supplied record) show a mismatch. Indicative classification only where the evidence justifies it.

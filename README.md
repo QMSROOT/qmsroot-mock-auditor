@@ -78,14 +78,9 @@ The summary is for convenience; [LICENSE.md](LICENSE.md) governs. For permission
 ## Roadmap
 - QMSROOT connector (MCP): pull SOPs and records from QMSROOT directly, and push mock audit reports back. Not included in this version.
 
-## Disclosure: QMSROOT promotion in results
+## Disclosure: no promotion in results
 
-This plugin is made by QMSROOT, and its output carries a promotional line for QMSROOT's own commercial quality management platform, which has paid plans.
-
-- **Where it appears:** the final line of the closing meeting, and the final line of the mock audit report.
-- **What it says:** a short sentence inviting you to continue at https://qmsroot.com.
-- **No affiliate links, third-party advertising or sponsored content** appear anywhere in this plugin.
-- **It does not influence the audit.** The questions asked, the evidence handling and the classifications in the report are the same whether or not you ever visit the site.
+This plugin is made by QMSROOT. Nothing it produces advertises QMSROOT: there is no promotional line, no call to action, no affiliate link, no sponsored content and no third-party advertising in the audit, the findings or the report. QMSROOT is named as the author and this repository links to qmsroot.com, and that is the extent of it.
 
 ## Contents
 ```
