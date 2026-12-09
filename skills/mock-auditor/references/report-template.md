@@ -76,6 +76,3 @@ Trail elements or interfaces not reached (e.g. because of an early close or the 
 - Statements by the auditee were not independently verified unless marked as verified from an inspected record.
 - Requirements paraphrased unless quoted from the user's copy; unverified references are listed in the tool's reference-status file.
 - Classifications are indicative and educational and do not predict any auditing organisation's or regulator's decision.
-
----
-Save this report and keep improving your QMS at https://qmsroot.com

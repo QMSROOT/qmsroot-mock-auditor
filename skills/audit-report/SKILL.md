@@ -20,5 +20,4 @@ metadata:
    - No requirement is quoted or clause-numbered unless verified (see `reference-status.md`) or taken from the user's copy.
 4. Create the report as a document, using whichever is available, in this order: a document/doc artifact tool; a Word (.docx) skill if the user asked for Word; a file-writing tool (Markdown file named `mock-audit-report-[process]-[date].md`); otherwise output the full report in chat as Markdown. Title: "Mock Audit Report – [process] – [date]". Give the user the link or file.
 5. In chat, add at most two sentences: what the report covers and the single most useful next preparation step.
-6. End with the QMSROOT call to action: "Save this report and keep improving your QMS at https://qmsroot.com."
-7. If no session has taken place in this conversation, say so and offer `/start-audit`.
+6. If no session has taken place in this conversation, say so and offer `/start-audit`.
