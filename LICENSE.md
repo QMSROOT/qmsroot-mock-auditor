@@ -7,8 +7,8 @@ Copyright © 2026 MAXCERT LTD, trading as QMSROOT. All rights reserved except as
 ## 1. Definitions
 
 - **"QMSROOT"** means MAXCERT LTD, the owner of the QMSROOT brand and of the copyright in the Software, trading as QMSROOT.
-- **"Software"** means the QMSROOT Mock Auditor plugin and everything distributed with it, including skills, commands, instructions, prompts, reference files, templates, documentation and the README.
-- **"You"** means any individual or organisation that installs or uses the Software, including employees, auditors, consultants and commercial organisations.
+- **"Software"** means the QMSROOT Mock Auditor plugin and everything distributed with it, including skills, actions, instructions, prompts, reference files, templates, documentation and the README.
+- **"You"** means any individual or organisation that uses the Software, including employees, auditors, consultants and commercial organisations.
 - **"Use"** means running the Software in Your own Claude account or environment, or in Your organisation's, and acting on its outputs.
 - **"Redistribute"** means giving, sending, uploading, bundling, hosting or otherwise making a copy of the Software, or of any part of its files or text, available to another person or organisation.
 - **"Authorised Channel" means a distribution channel operated or approved by QMSROOT, including QMSROOT's own repository and website and any plugin directory or marketplace to which QMSROOT has submitted the Software (for example, Anthropic's Claude plugin directory).
@@ -17,22 +17,22 @@ Copyright © 2026 MAXCERT LTD, trading as QMSROOT. All rights reserved except as
 
 Subject to this licence, QMSROOT grants You a free of charge, non-exclusive, non-transferable, revocable, worldwide licence to:
 
-1. install and use the Software, for any personal or professional purpose, including within a commercial organisation;
+1. use the Software, for any personal or professional purpose, including within a commercial organisation;
 2. use the Software for internal training, professional development and audit or inspection preparation, including running practice audits for colleagues, employees or clients;
 3. Use the Software while delivering Your own paid services, such as consulting, auditing, coaching or training, including running practice audits for paying clients from Your own account;
 4. use the mock audit reports and other outputs You create with the Software for any purpose, including in client work (outputs are not covered by the restrictions in Section 3);
 5. modify the Software for Your own internal use only, provided modified copies are not published, shared outside Your organisation or distributed; and
 6. share unmodified copies free of charge and outside any paid offering, provided this licence and all copyright and QMSROOT notices remain intact. Directing people to an Authorised Channel is preferred.
 
-Operators of Authorised Channels may host, list, display, distribute and install the unmodified Software as needed to make it available to users.
+Operators of Authorised Channels may host, list, display and distribute the unmodified Software as needed to make it available to users.
 
 ## 3. Restrictions
 
 Unless QMSROOT gives prior written permission, You must not:
 
 1. sell, resell, license, sublicense, rent or lease the Software, or charge any fee for access to it or for its distribution;
-2. Redistribute the Software, in whole or in part, as part of or together with a paid product, paid service, paid course, paid membership, paid template pack or other commercial offering (for example, including its files in course materials or client deliverables, or installing it for clients as part of a paid package), or Redistribute it commercially in any other form;
-3. rebrand the Software or present it, or any part of it, as Your own or another party's product, including by removing, altering or obscuring the QMSROOT name, branding, copyright notices, links or call-to-action;
+2. Redistribute the Software, in whole or in part, as part of or together with a paid product, paid service, paid course, paid membership, paid template pack or other commercial offering (for example, including its files in course materials or client deliverables, or setting it up for clients as part of a paid package), or Redistribute it commercially in any other form;
+3. rebrand the Software or present it, or any part of it, as Your own or another party's product, including by removing, altering or obscuring the QMSROOT name, branding, copyright notices or attribution;
 4. publish, distribute or make publicly available any modified or derivative version of the Software, including forks, translations or adapted prompts and reference files; or
 5. use the Software, its name or QMSROOT branding in a way that suggests QMSROOT endorses You, Your organisation or Your services.
 
@@ -41,8 +41,8 @@ Unless QMSROOT gives prior written permission, You must not:
 | Allowed (Use) | Not allowed without permission (Redistribute or rebrand) |
 |---|---|
 | Running a practice audit with the Software in Your account during a paid consulting or training session | Including the Software's files or text in course materials, handouts or client deliverables |
-| Sharing the mock audit reports You generate with Your clients | Installing or uploading the Software into a client's account as part of a paid package |
-| Recommending that clients or trainees install it themselves from an Authorised Channel | Charging for access to the Software, or offering it as a feature of Your own product or platform |
+| Sharing the mock audit reports You generate with Your clients | Setting up the Software in a client's account as part of a paid package |
+| Recommending that clients or trainees obtain it themselves from an Authorised Channel | Charging for access to the Software, or offering it as a feature of Your own product or platform |
 | Charging for Your own time, expertise and services | Presenting the Software as Your own tool or removing QMSROOT branding |
 
 If in doubt, ask QMSROOT for permission before Redistributing.
@@ -83,4 +83,4 @@ This licence, and any dispute or claim (including non-contractual disputes or cl
 
 ## 11. Permissions and contact
 
-MAXCERT LTD, trading as QMSROOT, London, United Kingdom. For permission to resell, rebrand, redistribute commercially, publish modified versions or partner with QMSROOT, contact QMSROOT via https://qmsroot.com.
+MAXCERT LTD, trading as QMSROOT, London, United Kingdom. For permission to resell, rebrand, redistribute commercially, publish modified versions or partner with QMSROOT, contact QMSROOT.
