@@ -19,9 +19,7 @@ Practise the audit before it matters. A voice- and text-friendly mock auditor fo
 - **Privacy prompts:** reminds you to anonymise names, suppliers and patient data before every upload.
 
 ## Getting started
-Add the plugin from the Claude directory, then start a new conversation and type `/start-audit` or "audit me". The auditor should welcome you and ask, in one message, which standard, audit type, process and auditor style you want.
-
-If you previously added an older standalone "mock-auditor" skill, turn it off under **Customize → Skills** so this version is used.
+Start a new conversation and type `/start-audit` or "audit me". The auditor should welcome you and ask, in one message, which standard, audit type, process and auditor style you want.
 
 ## Commands
 | Command | What it does |
@@ -43,7 +41,7 @@ The plugin is only instructions and reference text. It executes no code, reaches
 - Anonymise everything you share. Your organisation's AI policy applies.
 
 ## Licence
-QMSROOT Mock Auditor is © 2026 MAXCERT LTD, trading as QMSROOT, and free to use under the **QMSROOT Free-Use Licence** (see [LICENSE.md](LICENSE.md)). In short:
+QMSROOT Mock Auditor is © 2026 MAXCERT LTD, trading as QMSROOT, and free to use under the **QMSROOT Free-Use Licence** (supplied with the plugin). In short:
 
 - **You may** use it for free, as an individual, employee, auditor, consultant or commercial organisation, including for internal training and professional audit preparation. You may use it while delivering your own paid consulting or training, and use the reports you create however you like.
 - **You may not** sell it, rebrand it, hand it out as part of a paid product, course or service, or publish modified versions without written permission from QMSROOT.
@@ -51,7 +49,7 @@ QMSROOT Mock Auditor is © 2026 MAXCERT LTD, trading as QMSROOT, and free to use
 - **Educational tool only:** it is not a certification, audit or regulatory-compliance guarantee.
 - **Separately licensed:** the QMSROOT platform, backend intelligence and integrations are not covered by this licence.
 
-The summary is for convenience; [LICENSE.md](LICENSE.md) governs.
+The summary is for convenience; the licence text itself governs.
 
 ## Disclosure
 Made by QMSROOT. Its output carries no promotional line, call to action, affiliate link, sponsored content or third-party advertising.
