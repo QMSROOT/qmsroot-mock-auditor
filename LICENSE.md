@@ -10,7 +10,7 @@ Copyright © 2026 MAXCERT LTD, trading as QMSROOT. All rights reserved except as
 - **"Software"** means the QMSROOT Mock Auditor plugin and everything distributed with it, including skills, actions, instructions, prompts, reference files, templates, documentation and the README.
 - **"You"** means any individual or organisation that uses the Software, including employees, auditors, consultants and commercial organisations.
 - **"Use"** means running the Software in Your own Claude account or environment, or in Your organisation's, and acting on its outputs.
-- **"Redistribute"** means giving, sending, uploading, bundling, hosting or otherwise making a copy of the Software, or of any part of its files or text, available to another person or organisation.
+- **"Redistribute"** means giving, sending, bundling, hosting or otherwise making a copy of the Software, or of any part of its files or text, available to another person or organisation.
 - **"Authorised Channel" means a distribution channel operated or approved by QMSROOT, including QMSROOT's own repository and website and any plugin directory or marketplace to which QMSROOT has submitted the Software (for example, Anthropic's Claude plugin directory).
 
 ## 2. Free-use grant
