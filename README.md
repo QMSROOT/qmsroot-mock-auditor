@@ -2,7 +2,7 @@
 
 Practise the audit before it matters. A voice- and text-friendly mock auditor for quality professionals, free to use.
 
-**Status: version 0.9.4 (pilot).** Feedback welcome via https://qmsroot.com.
+**Status: version 0.9.5 (pilot).**
 
 ## What it does
 - **Fast start:** one setup turn with tick-box options for standard, audit type, duration and style where your Claude app supports them (a short prose question otherwise, e.g. in voice), or just say "go" for defaults (ISO 13485, internal audit, internal audit process, 20 minutes, standard auditor). The auditor confirms the scope before the first question.
@@ -18,32 +18,8 @@ Practise the audit before it matters. A voice- and text-friendly mock auditor fo
 - **Source discipline:** quotes requirements only from your own copy of the standard or verified references; everything else is marked as paraphrase.
 - **Privacy prompts:** reminds you to anonymise names, suppliers and patient data before every upload.
 
-## Installation
-
-### Claude (web, desktop and Cowork)
-- **From the Claude directory (once listed):** open **Customize → Plugins → Discover**, search for "QMSROOT Mock Auditor" and add it.
-- **Before it is listed:** download this repository as a ZIP (green **Code** button → **Download ZIP**), then in Claude open **Customize → Plugins**, choose to add or upload a plugin, and select the ZIP. Upload options depend on your plan and organisation settings.
-
-### Claude Code
-Add the QMSROOT marketplace and install the plugin from your terminal:
-
-```bash
-claude plugin marketplace add QMSROOT/qmsroot-mock-auditor
-claude plugin install qmsroot-mock-auditor@qmsroot
-```
-
-Or in one step inside a Claude Code session (Claude Code v2.1.275 or later):
-
-```
-/plugin install qmsroot-mock-auditor --marketplace QMSROOT/qmsroot-mock-auditor
-```
-
-To update later: `claude plugin update qmsroot-mock-auditor@qmsroot`.
-
-### Check it works
+## Getting started
 Start a new conversation and type `/start-audit` or "audit me". The auditor should welcome you and ask, in one message, which standard, audit type, process and auditor style you want.
-
-If you previously uploaded an older standalone "mock-auditor" skill, turn it off under **Customize → Skills** so this version is used.
 
 ## Commands
 | Command | What it does |
@@ -55,44 +31,25 @@ If you previously uploaded an older standalone "mock-auditor" skill, turn it off
 
 Natural language works too: "audit me on CAPA", "pause", "end the audit".
 
-## What the plugin runs and sends
-The plugin contains only instructions and reference text. It runs no scripts, installs no packages, connects to no external services and sends no data anywhere. Documents you upload are handled by Claude like any other conversation content. The report is created with whatever document tool your Claude session already has (a Claude doc, a Word file or a Markdown file), or shown in the chat.
+## What it runs and sends
+The plugin is only instructions and reference text. It executes no code, reaches no outside service and sends your material nowhere. Documents you upload are handled by Claude like any other conversation content. The report is created with whatever document tool your Claude session already has, or shown in the chat.
 
 ## Limitations
 - Educational practice only. Not an audit, certification decision or regulatory advice. Classifications in the report are indicative and do not predict any auditing organisation's or regulator's decision.
 - Professional validation of the methodology is pending.
-- Many framework facts (editions, dates, timelines) are deliberately marked unverified; see `skills/mock-auditor/references/reference-status.md`.
+- Many framework facts (editions, dates, timelines) are deliberately marked unverified; the reference notes inside the plugin say which.
 - Anonymise everything you share. Your organisation's AI policy applies.
 
 ## Licence
-QMSROOT Mock Auditor is © 2026 MAXCERT LTD, trading as QMSROOT, and free to use under the **QMSROOT Free-Use Licence** (see [LICENSE.md](LICENSE.md)). In short:
+QMSROOT Mock Auditor is © 2026 MAXCERT LTD, trading as QMSROOT, and free to use under the **QMSROOT Free-Use Licence** (supplied with the plugin). In short:
 
-- **You may** install and use it for free, as an individual, employee, auditor, consultant or commercial organisation, including for internal training and professional audit preparation. You may use it while delivering your own paid consulting or training, and use the reports you create however you like.
-- **You may not** sell it, rebrand it, hand it out as part of a paid product, course or service, or publish modified versions without written permission from QMSROOT. Point people to this repository or the Claude directory instead.
-- **QMSROOT keeps** its copyright and branding; notices and links must stay intact.
+- **You may** use it for free, as an individual, employee, auditor, consultant or commercial organisation, including for internal training and professional audit preparation. You may use it while delivering your own paid consulting or training, and use the reports you create however you like.
+- **You may not** sell it, rebrand it, hand it out as part of a paid product, course or service, or publish modified versions without written permission from QMSROOT.
+- **QMSROOT keeps** its copyright and branding; notices must stay intact.
 - **Educational tool only:** it is not a certification, audit or regulatory-compliance guarantee.
-- **Separately licensed:** the QMSROOT platform, backend intelligence and integrations (including any future QMSROOT connector) are not covered by this licence.
+- **Separately licensed:** the QMSROOT platform, backend intelligence and integrations are not covered by this licence.
 
-The summary is for convenience; [LICENSE.md](LICENSE.md) governs. For permissions or partnerships, contact QMSROOT via https://qmsroot.com.
+The summary is for convenience; the licence text itself governs.
 
-## Roadmap
-- QMSROOT connector (MCP): pull SOPs and records from QMSROOT directly, and push mock audit reports back. Not included in this version.
-
-## Disclosure: no promotion in results
-
-This plugin is made by QMSROOT. Nothing it produces advertises QMSROOT: there is no promotional line, no call to action, no affiliate link, no sponsored content and no third-party advertising in the audit, the findings or the report. QMSROOT is named as the author and this repository links to qmsroot.com, and that is the extent of it.
-
-## Contents
-```
-.claude-plugin/plugin.json       plugin manifest
-.claude-plugin/marketplace.json  lets Claude Code install from this repository
-skills/mock-auditor/             core auditor behaviour + references
-skills/start-audit/              /start-audit
-skills/pause-audit/              /pause-audit
-skills/end-audit/                /end-audit
-skills/audit-report/             /audit-report
-LICENSE.md                       QMSROOT Free-Use Licence
-```
-
----
-More at https://qmsroot.com
+## Disclosure
+Made by QMSROOT. Its output carries no promotional line, call to action, affiliate link, sponsored content or third-party advertising.
